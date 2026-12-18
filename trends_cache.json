@@ -112,24 +112,21 @@
     "toronto blue jays": "2026-03-25T11:29:49.685022+00:00"
   },
   "Brazil": {
-    "benfica x tondela": "2026-12-17T20:54:58.339549+00:00"
+    "pacers x trail blazers": "2026-12-18T00:09:49.631050+00:00"
   },
   "USA": {
-    "benfica vs tondela": "2026-12-17T20:55:01.630778+00:00"
+    "maple leafs vs devils": "2026-12-18T00:09:52.965584+00:00",
+    "bears vs bills": "2026-12-18T00:09:52.965584+00:00"
   },
   "Mexico": {
-    "atalanta vs": "2026-12-17T20:55:04.940370+00:00",
-    "monaco vs": "2026-12-17T20:55:04.940370+00:00",
-    "brighton vs": "2026-12-17T20:55:04.940370+00:00"
+    "49ers vs chargers": "2026-12-18T00:09:56.302638+00:00"
   },
   "Nigeria": {
-    "braga vs egnatia": "2026-12-17T20:55:08.227175+00:00",
-    "benfica vs tondela": "2026-12-17T20:55:08.227175+00:00",
-    "wisla plock vs kks lech poznan": "2026-12-17T20:55:08.227175+00:00"
+    "kauno žalgiris vs freiburg": "2026-12-18T00:09:59.548686+00:00",
+    "gent vs sk brann": "2026-12-18T00:09:59.548686+00:00"
   },
   "Italy": {
-    "india national cricket team vs sri lanka national cricket team": "2026-12-17T09:29:59.213808+00:00",
-    "england vs south africa": "2026-12-17T09:29:59.213808+00:00"
+    "bangladesh vs new zealand": "2026-12-18T00:10:02.970594+00:00"
   },
   "Morocco": {
     "real ávila vs real madrid": "2026-12-17T20:55:14.836378+00:00",
@@ -139,10 +136,11 @@
     "panathinaikos vs brighton": "2026-12-17T20:55:18.320237+00:00"
   },
   "UK": {
-    "braga vs egnatia": "2026-12-17T20:55:21.827954+00:00"
+    "76ers vs mavericks": "2026-12-18T00:10:13.861853+00:00"
   },
   "Canada": {
-    "atalanta vs mjällby": "2026-12-17T20:55:25.068411+00:00",
-    "ajax vs getafe": "2026-12-17T20:55:25.068411+00:00"
+    "bangladesh vs new zealand": "2026-12-18T00:10:17.188371+00:00",
+    "maple leafs vs devils": "2026-12-18T00:10:17.188371+00:00",
+    "trail blazers vs pacers": "2026-12-18T00:10:17.188371+00:00"
   }
 }
