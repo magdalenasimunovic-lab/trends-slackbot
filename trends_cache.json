@@ -112,25 +112,20 @@
     "toronto blue jays": "2026-03-25T11:29:49.685022+00:00"
   },
   "Brazil": {
-    "corinthians x cruzeiro basquete": "2026-12-21T23:25:38.081910+00:00",
-    "paulistano x minas": "2026-12-21T23:25:38.081910+00:00"
+    "clippers x nuggets": "2026-12-22T05:25:48.812200+00:00"
   },
   "USA": {
-    "knicks vs cavaliers": "2026-12-21T23:25:41.413002+00:00",
-    "blues vs panthers": "2026-12-21T23:25:41.413002+00:00",
-    "blue jackets vs flyers": "2026-12-21T23:25:41.413002+00:00",
-    "ca baptist vs purdue": "2026-12-21T23:25:41.413002+00:00",
-    "76ers vs hornets": "2026-12-21T23:25:41.413002+00:00",
-    "kings vs magic": "2026-12-21T23:25:41.413002+00:00",
-    "northern az vs iowa state": "2026-12-21T23:25:41.413002+00:00"
+    "nfl playoff picture": "2026-12-22T05:25:52.003904+00:00",
+    "nfl wild card standings": "2026-12-22T05:25:52.003904+00:00"
   },
   "Mexico": {
-    "posiciones de famalicão contra fc porto": "2026-12-21T23:25:44.753146+00:00"
+    "nuggets vs clippers": "2026-12-22T05:25:55.219428+00:00",
+    "posiciones de nfl": "2026-12-22T05:25:55.219428+00:00",
+    "nfl playoff picture": "2026-12-22T05:25:55.219428+00:00",
+    "nfl standings": "2026-12-22T05:25:55.219428+00:00"
   },
   "Nigeria": {
-    "athletic bilbao vs real betis standings": "2026-12-21T23:25:48.252312+00:00",
-    "premier league fixtures": "2026-12-21T23:25:48.252312+00:00",
-    "rio ave f.c. vs benfica standings": "2026-12-21T23:25:48.252312+00:00"
+    "lakers vs pacers": "2026-12-22T05:25:58.377480+00:00"
   },
   "Italy": {
     "chelsea f.c. vs aston villa standings": "2026-12-21T23:25:51.567034+00:00"
@@ -139,12 +134,14 @@
     "chelsea vs aston villa": "2026-12-21T23:25:55.177782+00:00"
   },
   "Spain": {
-    "posiciones de la liga": "2026-12-21T23:25:58.612436+00:00"
+    "nfl": "2026-12-22T05:26:07.874755+00:00"
   },
   "UK": {
-    "athletic bilbao vs real betis standings": "2026-12-21T23:26:02.080975+00:00"
+    "arsenal transfer news": "2026-12-22T05:26:11.053372+00:00",
+    "lakers vs pacers": "2026-12-22T05:26:11.053372+00:00"
   },
   "Canada": {
-    "athletic bilbao vs real betis standings": "2026-12-21T23:26:05.518123+00:00"
+    "nfl standings": "2026-12-22T05:26:14.408706+00:00",
+    "new england patriots standings": "2026-12-22T05:26:14.408706+00:00"
   }
 }
