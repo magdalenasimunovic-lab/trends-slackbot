@@ -112,29 +112,30 @@
     "toronto blue jays": "2026-03-25T11:29:49.685022+00:00"
   },
   "Brazil": {
-    "brisbane roar x perth glory": "2026-12-30T10:14:36.912768+00:00"
+    "bulls x celtics": "2026-12-31T00:16:56.418625+00:00",
+    "raptors x wizards": "2026-12-31T00:16:56.418625+00:00"
   },
   "USA": {
-    "toledo vs michigan": "2026-12-30T18:13:58.676593+00:00"
+    "celtics vs bulls": "2026-12-31T00:16:59.666307+00:00",
+    "wizards vs raptors": "2026-12-31T00:16:59.666307+00:00",
+    "oilers vs bruins": "2026-12-31T00:16:59.666307+00:00"
   },
   "Mexico": {
     "fulham vs arsenal": "2026-12-30T18:14:01.895021+00:00",
     "america vs santos": "2026-12-30T18:14:01.895021+00:00"
   },
   "Nigeria": {
-    "chelsea fc joao pedro injury": "2026-12-30T18:14:05.116694+00:00",
-    "man utd vs sunderland": "2026-12-30T18:14:05.116694+00:00",
-    "coventry vs brentford prediction": "2026-12-30T18:14:05.116694+00:00"
+    "champions league table": "2026-12-31T00:17:06.268439+00:00",
+    "estoril vs alverca": "2026-12-31T00:17:06.268439+00:00"
   },
   "Italy": {
     "australia vs new zealand": "2026-12-29T05:49:15.975386+00:00"
   },
   "Morocco": {
-    "wydad ac vs as far": "2026-12-30T18:14:11.561550+00:00",
-    "widad témara vs raja ca": "2026-12-30T18:14:11.561550+00:00"
+    "classement premier league": "2026-12-31T00:17:12.869851+00:00"
   },
   "Spain": {
-    "euro stoxx 50": "2026-12-30T18:14:14.787368+00:00"
+    "aston villa vs liverpool f.c. standings": "2026-12-31T00:17:16.204021+00:00"
   },
   "UK": {
     "fulham vs arsenal": "2026-12-30T18:14:18.052208+00:00",
@@ -142,6 +143,8 @@
     "man utd vs sunderland": "2026-12-30T18:14:18.052208+00:00"
   },
   "Canada": {
-    "louisville vs auburn": "2026-12-30T18:14:21.427498+00:00"
+    "oilers vs bruins": "2026-12-31T00:17:22.642610+00:00",
+    "wizards vs raptors": "2026-12-31T00:17:22.642610+00:00",
+    "sabres vs panthers": "2026-12-31T00:17:22.642610+00:00"
   }
 }
